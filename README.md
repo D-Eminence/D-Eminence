@@ -4,6 +4,12 @@
 
 I build and ship real-world software with AI-assisted development, from system design to deployment. At Health ID I help build digital health identity infrastructure, including the OCR system that digitizes paper medical records.
 
+I'm open to work in AI engineering, hybrid between Ilorin and Lagos.
+
+![status](https://img.shields.io/badge/status-open%20to%20work-1a7f37?style=flat-square&labelColor=555555)
+![based](https://img.shields.io/badge/based-Ilorin%20and%20Lagos-0B6464?style=flat-square&labelColor=555555)
+[![portfolio](https://img.shields.io/badge/portfolio-ibrahim--umar.vercel.app-EDA93A?style=flat-square&labelColor=555555)](https://ibrahim-umar.vercel.app)
+
 ![Terminal window. whoami: Ibrahim Umar, AI engineer. focus: LLM API integration, prompt engineering, OCR, workflow automation. role: Founder and Lead Software Developer, Health ID. now: AI-Native Full-Stack Engineer Program, Learn2Earn Fellowship. projects: health, leadscope-ai, amanah-hazel, trackoja-phase-1, plottobuild, Attendance-system. status: open to work, hybrid (Ilorin and Lagos).](terminal.png)
 
 ### What I work with
